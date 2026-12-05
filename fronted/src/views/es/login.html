@@ -1,52 +1,235 @@
 <!DOCTYPE html>
-<html lang="en">
 
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Disponibilidad de ambientes | Gestión de ambientes Putumayo</title>
-    <link rel="stylesheet" href="../../estilos/variables.css">
-    <link rel="stylesheet" href="../../estilos/base.css">
-    <link rel="stylesheet" href="../../estilos/componentes.css">
-    <link rel="stylesheet" href="../../estilos/layout.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter&display=swap">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>
+   Inicio de sesión | SENA
+  </title>
+<link href="../../estilos/styles.css" rel="stylesheet"/>
 </head>
-
 <body>
-    <a class="saltar" href="#contenido">Saltar al contenido</a>
-    <header class="encabezado">
-        <p class="marca"><a href="index.html"> Gestión de <span> ambientes e instructores</span></a></p>
-        <nav aria-label="Menú principal">
-            <ul class="menu">
-                <li><a href="../index.html" aria-current="page">Inicio</a></li>
-                <li><a href="consulta-cursos.html">Cursos</a></li>
-                <li><a href="municipios.html">Municipios</a></li>
-                <li><a href="disponibilidad.html">Disponibilidad</a></li>
-                <li><a href="asignacion.html">Asignacion</a></li>
-            </ul>
-        </nav>
-    </header>
-    <main id="contenido" class="contenido">
-        <section class="tarjeta formulario-angosto" aria-labelledby="titulo-login">
-            <h1 id="titulo-login">Iniciar sesión</h1>
-            <form action="#" method="post" class="formulario">
-                <p class="campo">
-                    <label for="usuario">Usuario</label>
-                    <input id="usuario" name="usuario" type="text" autocomplete="username" required>
-                </p>
-                <p class="campo">
-                    <label for="clave">Contraseña</label>
-                    <input id="clave" name="clave" type="password" autocomplete="current-password" required>
-                </p>
-                <p class="mensaje-error" id="error-login" hidden>Usuario o contraseña incorrectos.</p>
-                <p class="btn-login"><button type="submit" class="btn-primario">Ingresar</button></p>
-            </form>
-        </section>
-    </main>
-    <footer class="pie">
-        <p>Centro Agroforestal y Acuícola Arapaima - SENA Regional Putumayo</p>
-    </footer>
+<header>
+<strong>
+    SENA · Gestión de ambientes
+   </strong>
+<span>
+    Regional Putumayo · ES
+   </span>
+</header>
+<aside>
+<nav aria-label="Menú principal">
+<!-- Inicio de sección general -->
+<details open="">
+<summary>Principal</summary>
+<ul>
+<li>
+<a href="../index.html">
+        Inicio
+       </a>
+</li>
+<li>
+<a aria-current="page" href="login.html">
+        Inicio de sesión
+       </a>
+</li>
+<li>
+<a href="asignacion.html">
+        Asignación de horarios
+       </a>
+</li>
+<li>
+<a href="detalle-curso.html">
+        Detalle del curso
+       </a>
+</li>
+</ul>
+</details>
+<!-- Fin de sección general -->
+<!-- Esther empieza aquí -->
+<details>
+<summary>Ambientes e instructores</summary>
+<ul>
+<li>
+<a href="ambientes.html">
+        Administración de ambientes
+       </a>
+</li>
+<li>
+<a href="registrar-ambiente.html">
+        Registrar ambiente
+       </a>
+</li>
+<li>
+<a href="instructores.html">
+        Registro de instructores
+       </a>
+</li>
+</ul>
+</details>
+<!-- Esther termina aquí -->
+<!-- Ruben empieza aquí -->
+<details>
+<summary>Reportes y permisos</summary>
+<ul>
+<li>
+<a href="reportes.html">
+        Reportes y consultas
+       </a>
+</li>
+<li>
+<a href="permisos.html">
+        Gestión de permisos
+       </a>
+</li>
+<li>
+<a href="mi-horario.html">
+        Horario del instructor
+       </a>
+</li>
+</ul>
+</details>
+<!-- Ruben termina aquí -->
+<!-- Karol empieza aquí -->
+<details>
+<summary>Disponibilidad y calendario</summary>
+<ul>
+<li>
+<a href="disponibilidad.html">
+        Consulta en tiempo real
+       </a>
+</li>
+<li>
+<a href="calendario.html">
+        Calendario visual
+       </a>
+</li>
+<li>
+<a href="detalle-ambiente.html">
+        Detalle de ambiente
+       </a>
+</li>
+</ul>
+</details>
+<!-- Karol termina aquí -->
+<!-- Camilo empieza aquí -->
+<details>
+<summary>Notificaciones y ubicaciones</summary>
+<ul>
+<li>
+<a href="notificaciones.html">
+        Notificaciones de cambios
+       </a>
+</li>
+<li>
+<a href="sedes.html">
+        Gestión por sedes y municipios
+       </a>
+</li>
+<li>
+<a href="mapa.html">
+        Mapa de municipios
+       </a>
+</li>
+</ul>
+</details>
+<!-- Camilo termina aquí -->
+<!-- Alex empieza aquí -->
+<details>
+<summary>Búsqueda y registros</summary>
+<ul>
+<li>
+<a href="busqueda-avanzada.html">
+        Búsqueda avanzada
+       </a>
+</li>
+<li>
+<a href="historial-cambios.html">
+        Historial de cambios
+       </a>
+</li>
+<li>
+<a href="exportacion.html">
+        Exportación de información
+       </a>
+</li>
+</ul>
+</details>
+<!-- Alex termina aquí -->
+</nav>
+</aside>
+<main>
+<!-- Inicio de sección general -->
+<h1>
+    Inicio de sesión
+   </h1>
+<p class="nota">
+    Datos de demostración académica.
+   </p>
+<section>
+<h2>
+     Acceso de demostración
+    </h2>
+<form>
+<fieldset>
+<legend>
+       Acceso de demostración
+      </legend>
+<div class="filtros">
+<div class="campo">
+<label for="usuario">
+         Usuario
+        </label>
+<input id="usuario" name="usuario" required="" type="text"/>
+</div>
+<div class="campo">
+<label for="contrasena">
+         Contraseña
+        </label>
+<input id="contrasena" name="contrasena" required="" type="password"/>
+</div>
+<div class="campo">
+<label for="rol">
+         Rol
+        </label>
+<select id="rol" name="rol" required="">
+<option value="">
+          Seleccione
+         </option>
+<option>
+          Administrador
+         </option>
+<option>
+          Coordinador
+         </option>
+<option>
+          Instructor
+         </option>
+<option>
+          Aprendiz
+         </option>
+</select>
+</div>
+</div>
+<div class="acciones">
+<button type="reset">
+        Limpiar
+       </button>
+<button class="btn-primario" type="submit">
+        Ingresar
+       </button>
+</div>
+</fieldset>
+</form>
+<p class="nota">
+     Formulario de demostración, sin persistencia.
+    </p>
+</section>
+<!-- Fin de sección general -->
+</main>
+<footer>
+   Centro Agroforestal y Acuícola Arapaima · SENA
+  </footer>
 </body>
-
 </html>
