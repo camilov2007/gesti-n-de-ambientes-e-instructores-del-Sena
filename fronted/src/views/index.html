@@ -1,47 +1,184 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Consulta de cursos | Gestión de ambientes</title>
-    <link rel="stylesheet" href="../estilos/variables.css">
-    <link rel="stylesheet" href="../estilos/base.css">
-    <link rel="stylesheet" href="../estilos/componentes.css">
-    <link rel="stylesheet" href="../estilos/layout.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter&display=swap">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>
+   Inicio | SENA
+  </title>
+<link href="../estilos/styles.css" rel="stylesheet"/>
 </head>
-
 <body>
-    <a class="saltar" href="#contenido">Saltar al contenido</a>
-    <header class="encabezado">
-        <p class="marca"><a href="index.html"> Gestión de <span> Ambientes e Instructores</span></a></p>
-        <nav aria-label="Menú principal">
-            <ul class="menu">
-                <li><a href="index.html" aria-current="page">Inicio</a></li>
-                <li><a href="es/consulta-cursos.html">Cursos</a></li>
-                <li><a href="es/municipios.html">Municipios</a></li>
-                <li><a href="es/disponibilidad.html">Disponibilidad</a></li>
-                <li><a href="es/asignacion.html">Asignacion</a></li>
-            </ul>
-        </nav>
-    </header>
-    <main id="contenido" class="contenido">
-        <h1 id="titulo-cursos">Consulta de cursos, horarios y ambientes </h1>
-        <section aria-labelledby="titulo-filtros">
-           <h2 id="titulo-secundario">Accesos rápidos</h2>
-           <ul class="accesos">
-                <li><a href="es/consulta-cursos.html">Buscar un curso por su ficha o programa</a></li>
-                <li><a href="es/municipios.html">Ver los cursos en el mapa de municipios</a></li>
-                <li><a href="es/disponibilidad.html">Horario semanal de la ficha</a></li>
-                <li><a href="es/asignacion.html">Asignar ambiente, instructor y horario</a></li>
-                <li><a href="es/login.html">Iniciar sesión</a></li>
-           </ul>
-        </section>        
-    </main>
-    <footer class="pie">
-        <p>Centro Agroforestal y Acuícola Arapaima - SENA Regional Putumayo</p>
-    </footer>
+<header>
+<strong>
+    SENA · Gestión de ambientes
+   </strong>
+<span>
+    Regional Putumayo · ES
+   </span>
+</header>
+<aside>
+<nav aria-label="Menú principal">
+<!-- Inicio de sección general -->
+<details open="">
+<summary>Principal</summary>
+<ul>
+<li>
+<a aria-current="page" href="./index.html">
+        Inicio
+       </a>
+</li>
+<li>
+<a href="./es/login.html">
+        Inicio de sesión
+       </a>
+</li>
+<li>
+<a href="./es/asignacion.html">
+        Asignación de horarios
+       </a>
+</li>
+<li>
+<a href="src/views/es/detalle-curso.html">
+        Detalle del curso
+       </a>
+</li>
+</ul>
+</details>
+<!-- Fin de sección general -->
+<!-- Esther empieza aquí -->
+<details>
+<summary>Ambientes e instructores</summary>
+<ul>
+<li>
+<a href="src/views/es/ambientes.html">
+        Administración de ambientes
+       </a>
+</li>
+<li>
+<a href="src/views/es/registrar-ambiente.html">
+        Registrar ambiente
+       </a>
+</li>
+<li>
+<a href="src/views/es/instructores.html">
+        Registro de instructores
+       </a>
+</li>
+</ul>
+</details>
+<!-- Esther termina aquí -->
+<!-- Ruben empieza aquí -->
+<details>
+<summary>Reportes y permisos</summary>
+<ul>
+<li>
+<a href="src/views/es/reportes.html">
+        Reportes y consultas
+       </a>
+</li>
+<li>
+<a href="src/views/es/permisos.html">
+        Gestión de permisos
+       </a>
+</li>
+<li>
+<a href="src/views/es/mi-horario.html">
+        Horario del instructor
+       </a>
+</li>
+</ul>
+</details>
+<!-- Ruben termina aquí -->
+<!-- Karol empieza aquí -->
+<details>
+<summary>Disponibilidad y calendario</summary>
+<ul>
+<li>
+<a href="./es/Disponibilidad.html">
+        Consulta en tiempo real
+       </a>
+</li>
+<li>
+<a href="./es/calendario.html">
+        Calendario visual
+       </a>
+</li>
+<li>
+<a href="./es/detalle-ambiente.html">
+        Detalle de ambiente
+       </a>
+</li>
+</ul>
+</details>
+<!-- Karol termina aquí -->
+<!-- Camilo empieza aquí -->
+<details>
+<summary>Notificaciones y ubicaciones</summary>
+<ul>
+<li>
+<a href="src/views/es/notificaciones.html">
+        Notificaciones de cambios
+       </a>
+</li>
+<li>
+<a href="src/views/es/sedes.html">
+        Gestión por sedes y municipios
+       </a>
+</li>
+<li>
+<a href="src/views/es/mapa.html">
+        Mapa de municipios
+       </a>
+</li>
+</ul>
+</details>
+<!-- Camilo termina aquí -->
+<!-- Alex empieza aquí -->
+<details>
+<summary>Búsqueda y registros</summary>
+<ul>
+<li>
+<a href="src/views/es/busqueda-avanzada.html">
+        Búsqueda avanzada
+       </a>
+</li>
+<li>
+<a href="src/views/es/historial-cambios.html">
+        Historial de cambios
+       </a>
+</li>
+<li>
+<a href="src/views/es/exportacion.html">
+        Exportación de información
+       </a>
+</li>
+</ul>
+</details>
+<!-- Alex termina aquí -->
+</nav>
+</aside>
+<main>
+<!-- Inicio de sección general -->
+<h1>
+    Inicio
+   </h1>
+<p class="nota">
+    Datos de demostración académica.
+   </p>
+<section>
+<h2>
+     Portal de gestión de ambientes
+    </h2>
+<p>
+     Seleccione un módulo del menú para consultar o gestionar los ambientes de formación.
+    </p>
+</section>
+<!-- Fin de sección general -->
+</main>
+<footer>
+   Centro Agroforestal y Acuícola Arapaima · SENA
+  </footer>
 </body>
 </html>

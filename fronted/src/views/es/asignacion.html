@@ -1,130 +1,354 @@
 <!DOCTYPE html>
+
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Asignación | Gestion de ambientes putumayo</title>
-    <link rel="stylesheet" href="../../estilos/variables.css">
-    <link rel="stylesheet" href="../../estilos/base.css">
-    <link rel="stylesheet" href="../../estilos/componentes.css">
-    <link rel="stylesheet" href="../../estilos/layout.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter&display=swap">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>
+   Asignación de horarios | SENA
+  </title>
+<link href="../../estilos/styles.css" rel="stylesheet"/>
 </head>
-
-<body> 
-     <a class="Saltar" href="#contenido">Saltar al contenido</a>
-   <header class="encabezado"> 
-    <p class="marca"><a href="../index.html">Gestion de <span> ambientes e instructores</span></a></p>
-    <nav aria-label="Menú principal">
-        <ul class="menu">
-            <li><a href="../index.html" aria-current="page">inicio</a></li>
-            <li><a href="consulta-cursos.html" aria-label="Cursos">Cursos</a></li>
-            <li><a href="disponibilidad.html" aria-label="Disponibilidad">Disponibilidad</a></li>
-            <li><a href="municipios.html" aria-label="Municipios">Municipio</a></li>
-            <li><a href="asignacion.html" aria-label="Asignacion">Asignacion</a></li>
-          
-        </ul>
-    </nav>
-   </header>
-   <main id="contenido" class="contenido">
-    <h1>Asignación de ambientes e instructores</h1>
-        <form class="tarjeta_formulario" id="form_asignacion" action="#" method="post" novalidate>
-                <fieldset>
-                 <legend>Curso y ubicación</legend>
-                 <p class="campo">
-                 <label for="Ficha">Ficha</label>
-                 <select id="Ficha" name="Ficha" required aria-describedby="error-Ficha">
-                    <option value="">--</option>
-                    <option value="100001">100001 Análisis y Desarrollo de Software</option>
-                    <option value="100002">100002 cocina</option>
-                    <option value="100003">100003 tecnologo en conduccion vial</option>
-                 </select>
-                 <span class="error-ficha" id="error-Ficha"></span>
-                </p>
-            
-                <p class="campo">
-                 <label for="Municipio">Municipio</label>
-                 <select id="municipio" name="municipio" required  aria-describedby="error-municipio">
-                     <option value="">--</option>
-                     <option value="Puerto Asis">Puerto Asis</option>
-                     <option value="Mocoa">Mocoa</option>
-                     <option value="Orito">Orito</option>
-                     <option value="puerto-caicedo">Puerto Caicedo</option>
-                 </select>
-                 <span class="error-municipio" id="error-municipio"></ span>
-                </p>
-
-                <p class="campo">
-                 <label for="Sede">sede</label>
-                 <select id="sede" name="sede" required  aria-describedby="error-sede">
-                    <option value="">--</option>
-                    <option value="CAAA - 1">CAAA - 1</option>
-                    <option value="CAAA - 2">CAAA - 2</option>
-                    <option value="CAAA - 3">CAAA - 3</option>
-                 </select>
-                 <span class="error-sede" id="error-sede"></span>
-                </p>
-
-                <p class="campo">
-                 <label for="Aula">Aula</label>
-                 <select id="aula" name="aula" required aria-describedby="error-ambiente">
-                     <option value="">--</option>
-                     <option value="101">101</option>
-                     <option value="102">102</option>
-                     <option value="103">103</option>
-                 </select>
-                 <span class="error-ambiente" id="error-ambiente"></ span>
-                </p>
-            </fieldset> 
-            <fieldset>
-                <legend>Instructor y horaio</legend>   
-                <p class="campo">
-                 <label for="Instructor">Instructor</label>
-                 <select name="instructor" id="instructor" required  aria-describedby="error-instructor">
-                    <option value="">--</option>
-                    <option value="Instructor 1">Instructor 1</option>
-                    <option value="Instructor 2">Instructor 2</option>
-                    <option value="Instructor 3">Instructor 3</option>
-                    <option value="Instructor 4">Instructor 4</option>
-                 </select>
-                 <span class="error-instructor" id="error-instructor"></span>
-                </p>  
-
-                <p class="campo">
-                    <label for="dia">Día</label>
-                    <select name="dia" id="dia" required aria-describedby="error-dia">
-                        <option value="">--</option>
-                        <option value="1">Lunes</option>
-                        <option value="2">Martes</option>
-                        <option value="3">Miércoles</option>
-                        <option value="4">Jueves</option>
-                        <option value="5">Viernes</option>
-                    </select>
-                    <span class="error-dia" id="error-dia"></span>
-                </p>
-
-                <p class="campo">
-                    <label for="inicio">Hora Inicio</label>
-                    <input type="time" min="06:00" max="24:00"     name="inicio" id="inicio" step="1800" required
-                     aria-describedby="error-inicio">
-                    <span class="error-inicio" id="error-inicio"></span>
-                </p>
-                <p class="campo">
-                <label for="fin">Hora fin</label>
-                <input type="time" id="fin" name="fin" min="6:00" max="24:00" step="1800" required aria-describedby="error-fin"> <span class="error-fin" id="error-fin"></span>
-            </fieldset>
-            </p>
-            <p class="acciones">
-             <button type="reset" class="btn-secundario">Limpiar</button>
-            <button type="submit" class="btn-primario">Guardar asignación</button>
-            </p>
-        </form>
-   </main>
-   <aside></aside>
-   <footer class="pie">
-    <p>Centro Agroforestal y Acuicola Arapaima - SENA Regional Putumayo</p>
-   </footer>
-    
+<body>
+<header>
+<strong>
+    SENA · Gestión de ambientes
+   </strong>
+<span>
+    Regional Putumayo · ES
+   </span>
+</header>
+<aside>
+<nav aria-label="Menú principal">
+<!-- Inicio de sección general -->
+<details open="">
+<summary>Principal</summary>
+<ul>
+<li>
+<a href="../index.html">
+        Inicio
+       </a>
+</li>
+<li>
+<a href="login.html">
+        Inicio de sesión
+       </a>
+</li>
+<li>
+<a aria-current="page" href="asignacion.html">
+        Asignación de horarios
+       </a>
+</li>
+<li>
+<a href="detalle-curso.html">
+        Detalle del curso
+       </a>
+</li>
+</ul>
+</details>
+<!-- Fin de sección general -->
+<!-- Esther empieza aquí -->
+<details>
+<summary>Ambientes e instructores</summary>
+<ul>
+<li>
+<a href="ambientes.html">
+        Administración de ambientes
+       </a>
+</li>
+<li>
+<a href="registrar-ambiente.html">
+        Registrar ambiente
+       </a>
+</li>
+<li>
+<a href="instructores.html">
+        Registro de instructores
+       </a>
+</li>
+</ul>
+</details>
+<!-- Esther termina aquí -->
+<!-- Ruben empieza aquí -->
+<details>
+<summary>Reportes y permisos</summary>
+<ul>
+<li>
+<a href="reportes.html">
+        Reportes y consultas
+       </a>
+</li>
+<li>
+<a href="permisos.html">
+        Gestión de permisos
+       </a>
+</li>
+<li>
+<a href="mi-horario.html">
+        Horario del instructor
+       </a>
+</li>
+</ul>
+</details>
+<!-- Ruben termina aquí -->
+<!-- Karol empieza aquí -->
+<details>
+<summary>Disponibilidad y calendario</summary>
+<ul>
+<li>
+<a href="Disponibilidad.html">
+        Consulta en tiempo real
+       </a>
+</li>
+<li>
+<a href="calendario.html">
+        Calendario visual
+       </a>
+</li>
+<li>
+<a href="detalle-ambiente.html">
+        Detalle de ambiente
+       </a>
+</li>
+</ul>
+</details>
+<!-- Karol termina aquí -->
+<!-- Camilo empieza aquí -->
+<details>
+<summary>Notificaciones y ubicaciones</summary>
+<ul>
+<li>
+<a href="notificaciones.html">
+        Notificaciones de cambios
+       </a>
+</li>
+<li>
+<a href="sedes.html">
+        Gestión por sedes y municipios
+       </a>
+</li>
+<li>
+<a href="mapa.html">
+        Mapa de municipios
+       </a>
+</li>
+</ul>
+</details>
+<!-- Camilo termina aquí -->
+<!-- Alex empieza aquí -->
+<details>
+<summary>Búsqueda y registros</summary>
+<ul>
+<li>
+<a href="busqueda-avanzada.html">
+        Búsqueda avanzada
+       </a>
+</li>
+<li>
+<a href="historial-cambios.html">
+        Historial de cambios
+       </a>
+</li>
+<li>
+<a href="exportacion.html">
+        Exportación de información
+       </a>
+</li>
+</ul>
+</details>
+<!-- Alex termina aquí -->
+</nav>
+</aside>
+<main>
+<!-- Inicio de sección general -->
+<h1>
+    Asignación de horarios
+   </h1>
+<p class="nota">
+    Datos de demostración académica.
+   </p>
+<section>
+<h2>
+     Nueva asignación
+    </h2>
+<form>
+<fieldset>
+<legend>
+       Nueva asignación
+      </legend>
+<div class="filtros">
+<div class="campo">
+<label for="curso">
+         Curso
+        </label>
+<select id="curso" name="curso" required="">
+<option value="">
+          Seleccione
+         </option>
+<option>
+          1000001
+         </option>
+<option>
+          1000002
+         </option>
+</select>
+</div>
+<div class="campo">
+<label for="municipio">
+         Municipio
+        </label>
+<select id="municipio" name="municipio" required="">
+<option value="">
+          Seleccione
+         </option>
+<option>
+          Colón
+         </option>
+<option>
+          Mocoa
+         </option>
+<option>
+          Orito
+         </option>
+<option>
+          Puerto Asís
+         </option>
+<option>
+          Puerto Caicedo
+         </option>
+<option>
+          Puerto Guzmán
+         </option>
+<option>
+          Puerto Leguízamo
+         </option>
+<option>
+          San Francisco
+         </option>
+<option>
+          San Miguel
+         </option>
+<option>
+          Santiago
+         </option>
+<option>
+          Sibundoy
+         </option>
+<option>
+          Valle del Guamuez
+         </option>
+<option>
+          Villagarzón
+         </option>
+</select>
+</div>
+<div class="campo">
+<label for="sede">
+         Sede
+        </label>
+<select id="sede" name="sede" required="">
+<option value="">
+          Seleccione
+         </option>
+<option>
+          Centro Arapaima
+         </option>
+</select>
+</div>
+<div class="campo">
+<label for="aula">
+         Aula
+        </label>
+<select id="aula" name="aula" required="">
+<option value="">
+          Seleccione
+         </option>
+<option>
+          Laboratorio 201
+         </option>
+<option>
+          Aula 102
+         </option>
+<option>
+          Lab 102
+         </option>
+</select>
+</div>
+<div class="campo">
+<label for="instructor">
+         Instructor
+        </label>
+<select id="instructor" name="instructor" required="">
+<option value="">
+          Seleccione
+         </option>
+<option>
+          Juan Pérez
+         </option>
+<option>
+          María Gómez
+         </option>
+</select>
+</div>
+<div class="campo">
+<label for="dia">
+         Día
+        </label>
+<select id="dia" name="dia" required="">
+<option value="">
+          Seleccione
+         </option>
+<option>
+          Lunes
+         </option>
+<option>
+          Martes
+         </option>
+<option>
+          Miércoles
+         </option>
+<option>
+          Jueves
+         </option>
+<option>
+          Viernes
+         </option>
+<option>
+          Sábado
+         </option>
+</select>
+</div>
+<div class="campo">
+<label for="hora-de-inicio">
+         Hora de inicio
+        </label>
+<input id="hora-de-inicio" max="22:00" min="06:00" name="hora-de-inicio" required="" type="time"/>
+</div>
+<div class="campo">
+<label for="hora-de-fin">
+         Hora de fin
+        </label>
+<input id="hora-de-fin" max="22:00" min="06:00" name="hora-de-fin" required="" type="time"/>
+</div>
+</div>
+<div class="acciones">
+<button type="reset">
+        Limpiar
+       </button>
+<button class="btn-primario" type="submit">
+        Guardar asignación
+       </button>
+</div>
+</fieldset>
+</form>
+<p class="nota">
+     Formulario de demostración, sin persistencia.
+    </p>
+</section>
+<!-- Fin de sección general -->
+</main>
+<footer>
+   Centro Agroforestal y Acuícola Arapaima · SENA
+  </footer>
 </body>
 </html>
