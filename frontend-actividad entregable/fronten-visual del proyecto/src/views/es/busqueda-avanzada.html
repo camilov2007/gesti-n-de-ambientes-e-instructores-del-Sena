@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>
+   Búsqueda avanzada | SENA
+  </title>
+<link href="../../css/style.css" rel="stylesheet"/>
+</head>
+<body>
+<header>
+<strong>
+    SENA · Gestión de ambientes
+   </strong>
+<span>
+    Regional Putumayo · ES
+   </span>
+</header>
+<aside>
+<nav aria-label="Menú principal">
+<!-- Inicio de sección general -->
+<details>
+<summary>Principal</summary>
+<ul>
+<li>
+<a href="../../../index.html">
+        Inicio
+       </a>
+</li>
+<li>
+<a href="login.html">
+        Inicio de sesión
+       </a>
+</li>
+<li>
+<a href="asignacion.html">
+        Asignación de horarios
+       </a>
+</li>
+<li>
+<a href="detalle-curso.html">
+        Detalle del curso
+       </a>
+</li>
+</ul>
+</details>
+<!-- Fin de sección general -->
+<!-- Esther empieza aquí -->
+<details>
+<summary>Ambientes e instructores</summary>
+<ul>
+<li>
+<a href="ambientes.html">
+        Administración de ambientes
+       </a>
+</li>
+<li>
+<a href="registrar-ambiente.html">
+        Registrar ambiente
+       </a>
+</li>
+<li>
+<a href="instructores.html">
+        Registro de instructores
+       </a>
+</li>
+</ul>
+</details>
+<!-- Esther termina aquí -->
+<!-- Ruben empieza aquí -->
+<details>
+<summary>Reportes y permisos</summary>
+<ul>
+<li>
+<a href="reportes.html">
+        Reportes y consultas
+       </a>
+</li>
+<li>
+<a href="permisos.html">
+        Gestión de permisos
+       </a>
+</li>
+<li>
+<a href="mi-horario.html">
+        Horario del instructor
+       </a>
+</li>
+</ul>
+</details>
+<!-- Ruben termina aquí -->
+<!-- Karol empieza aquí -->
+<details>
+<summary>Disponibilidad y calendario</summary>
+<ul>
+<li>
+<a href="disponibilidad.html">
+        Consulta en tiempo real
+       </a>
+</li>
+<li>
+<a href="calendario.html">
+        Calendario visual
+       </a>
+</li>
+<li>
+<a href="detalle-ambiente.html">
+        Detalle de ambiente
+       </a>
+</li>
+</ul>
+</details>
+<!-- Karol termina aquí -->
+<!-- Camilo empieza aquí -->
+<details>
+<summary>Notificaciones y ubicaciones</summary>
+<ul>
+<li>
+<a href="notificaciones.html">
+        Notificaciones de cambios
+       </a>
+</li>
+<li>
+<a href="sedes.html">
+        Gestión por sedes y municipios
+       </a>
+</li>
+<li>
+<a href="mapa.html">
+        Mapa de municipios
+       </a>
+</li>
+</ul>
+</details>
+<!-- Camilo termina aquí -->
+<!-- Alex empieza aquí -->
+<details open="">
+<summary>Búsqueda y registros</summary>
+<ul>
+<li>
+<a aria-current="page" href="busqueda-avanzada.html">
+        Búsqueda avanzada
+       </a>
+</li>
+<li>
+<a href="historial-cambios.html">
+        Historial de cambios
+       </a>
+</li>
+<li>
+<a href="exportacion.html">
+        Exportación de información
+       </a>
+</li>
+</ul>
+</details>
+<!-- Alex termina aquí -->
+</nav>
+</aside>
+<main>
+<!-- Alex empieza aquí -->
+<h1>
+    Búsqueda avanzada
+   </h1>
+<p class="nota">
+    Datos de demostración académica.
+   </p>
+<section>
+<h2>
+     Búsqueda avanzada
+    </h2>
+<form method="get">
+<fieldset>
+<legend>
+       Filtros de consulta
+      </legend>
+<div class="filtros">
+<div class="campo">
+<label for="campo-0">
+         Ficha
+        </label>
+<select id="campo-0" name="campo-0">
+<option value="">
+          Todos
+         </option>
+<option>
+          1000001
+         </option>
+<option>
+          1000002
+         </option>
+</select>
+</div>
+<div class="campo">
+<label for="campo-1">
+         Programa de formación
+        </label>
+<select id="campo-1" name="campo-1">
+<option value="">
+          Todos
+         </option>
+<option>
+          Análisis y Desarrollo de Software
+         </option>
+</select>
+</div>
+<div class="campo">
+<label for="campo-2">
+         Instructor
+        </label>
+<select id="campo-2" name="campo-2">
+<option value="">
+          Todos
+         </option>
+<option>
+          Juan Pérez
+         </option>
+<option>
+          María Gómez
+         </option>
+<option>
+          Carlos Ruiz
+         </option>
+<option>
+          Laura Martínez
+         </option>
+</select>
+</div>
+<div class="campo">
+<label for="campo-3">
+         Ambiente
+        </label>
+<select id="campo-3" name="campo-3">
+<option value="">
+          Todos
+         </option>
+<option>
+          Laboratorio 201
+         </option>
+<option>
+          Aula 102
+         </option>
+<option>
+          Lab 102
+         </option>
+<option>
+          Lab 103
+         </option>
+</select>
+</div>
+<div class="campo">
+<label for="campo-4">
+         Disponibilidad
+        </label>
+<select id="campo-4" name="campo-4">
+<option value="">
+          Todos
+         </option>
+<option>
+          Libre
+         </option>
+<option>
+          Ocupada
+         </option>
+<option>
+          Mantenimiento
+         </option>
+</select>
+</div>
+<div class="campo">
+<label for="campo-5">
+         Sede
+        </label>
+<select id="campo-5" name="campo-5">
+<option value="">
+          Todos
+         </option>
+<option>
+          Centro Arapaima
+         </option>
+</select>
+</div>
+<div class="campo">
+<label for="campo-6">
+         Municipio
+        </label>
+<select id="campo-6" name="campo-6">
+<option value="">
+          Todos
+         </option>
+<option>
+          Colón
+         </option>
+<option>
+          Mocoa
+         </option>
+<option>
+          Orito
+         </option>
+<option>
+          Puerto Asís
+         </option>
+<option>
+          Puerto Caicedo
+         </option>
+<option>
+          Puerto Guzmán
+         </option>
+<option>
+          Puerto Leguízamo
+         </option>
+<option>
+          San Francisco
+         </option>
+<option>
+          San Miguel
+         </option>
+<option>
+          Santiago
+         </option>
+<option>
+          Sibundoy
+         </option>
+<option>
+          Valle del Guamuez
+         </option>
+<option>
+          Villagarzón
+         </option>
+</select>
+</div>
+</div>
+<div class="acciones">
+<button type="reset">
+        Limpiar filtros
+       </button>
+<button class="btn-primario" type="submit">
+        Buscar
+       </button>
+</div>
+</fieldset>
+</form>
+<p class="nota">
+     Maqueta HTML: consulta con datos de ejemplo, sin conexión a una base de datos.
+    </p>
+</section>
+<section>
+<h2>
+     Resultados de horarios
+    </h2>
+<div class="tabla-scroll">
+<table class="horario">
+<caption>
+       Horario de la ficha 1000001
+      </caption>
+<thead>
+<tr>
+<th scope="col">
+         Hora
+        </th>
+<th scope="col">
+         Lunes
+        </th>
+<th scope="col">
+         Martes
+        </th>
+<th scope="col">
+         Miércoles
+        </th>
+<th scope="col">
+         Jueves
+        </th>
+<th scope="col">
+         Viernes
+        </th>
+<th scope="col">
+         Sábado
+        </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">
+         06:00 – 07:00
+        </th>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario mantenimiento">
+         Mantenimiento
+        </td>
+</tr>
+<tr>
+<th scope="row">
+         07:00 – 08:00
+        </th>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+</tr>
+<tr>
+<th scope="row">
+         08:00 – 09:00
+        </th>
+<td class="celda-horario ocupada">
+         Ocupada: ficha 1000001
+         <br/>
+         Programación · Juan Pérez · Laboratorio 201
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+</tr>
+<tr>
+<th scope="row">
+         09:00 – 10:00
+        </th>
+<td class="celda-horario ocupada">
+         Ocupada: ficha 1000001
+         <br/>
+         Programación · Juan Pérez · Laboratorio 201
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+</tr>
+<tr>
+<th scope="row">
+         10:00 – 11:00
+        </th>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario ocupada">
+         Ocupada: ficha 1000001
+         <br/>
+         Taller de IA · Carlos Ruiz · Aula 102
+        </td>
+<td class="celda-horario ocupada">
+         Ocupada: ficha 1000001
+         <br/>
+         Base de datos · María Gómez · Lab 102
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+</tr>
+<tr>
+<th scope="row">
+         11:00 – 12:00
+        </th>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario ocupada">
+         Ocupada: ficha 1000001
+         <br/>
+         Taller de IA · Carlos Ruiz · Aula 102
+        </td>
+<td class="celda-horario ocupada">
+         Ocupada: ficha 1000001
+         <br/>
+         Base de datos · María Gómez · Lab 102
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+</tr>
+<tr>
+<th scope="row">
+         12:00 – 13:00
+        </th>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario ocupada">
+         Ocupada: ficha 1000001
+         <br/>
+         Redes · Laura Martínez · Lab 103
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+</tr>
+<tr>
+<th scope="row">
+         13:00 – 14:00
+        </th>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario ocupada">
+         Ocupada: ficha 1000001
+         <br/>
+         Redes · Laura Martínez · Lab 103
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+</tr>
+<tr>
+<th scope="row">
+         14:00 – 15:00
+        </th>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+</tr>
+<tr>
+<th scope="row">
+         15:00 – 16:00
+        </th>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+</tr>
+<tr>
+<th scope="row">
+         16:00 – 17:00
+        </th>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+</tr>
+<tr>
+<th scope="row">
+         17:00 – 18:00
+        </th>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+</tr>
+<tr>
+<th scope="row">
+         18:00 – 19:00
+        </th>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+</tr>
+<tr>
+<th scope="row">
+         19:00 – 20:00
+        </th>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+</tr>
+<tr>
+<th scope="row">
+         20:00 – 21:00
+        </th>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+</tr>
+<tr>
+<th scope="row">
+         21:00 – 22:00
+        </th>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+<td class="celda-horario libre">
+         Libre
+        </td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="leyenda">
+<span class="libre">
+      Libre
+     </span>
+<span class="ocupada">
+      Ocupada
+     </span>
+<span class="mantenimiento">
+      Mantenimiento
+     </span>
+</div>
+<div class="acciones">
+<button disabled="">
+      Modificar
+     </button>
+<button disabled="">
+      Eliminar
+     </button>
+</div>
+</section>
+<!-- Alex termina aquí -->
+</main>
+<footer>
+   Centro Agroforestal y Acuícola Arapaima · SENA
+  </footer>
+</body>
+</html>
