@@ -1,0 +1,29 @@
+
+:root {
+  /* Colores principales */
+  --color-primario: #0f766e;
+  --color-primario-oscuro: #115e59;
+  --color-secundario: #f59e0b;
+
+  /* Colores generales */
+  --color-fondo: #f8fafc;
+  --color-blanco: #ffffff;
+  --color-texto: #1e293b;
+  --color-borde: #cbd5e1;
+
+  /* Estados de disponibilidad */
+  --color-libre: #dcfce7;
+  --color-ocupada: #fee2e2;
+  --color-mantenimiento: #fef3c7;
+
+  /* Tipografía */
+  --fuente: "Inter", system-ui, sans-serif;
+
+  /* Espaciados */
+  --espacio-pequeno: 8px;
+  --espacio-mediano: 16px;
+  --espacio-grande: 24px;
+
+  /* Bordes */
+  --radio: 8px;
+}

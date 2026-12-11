@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>
+   Consulta en tiempo real | SENA
+  </title>
+<link href="../../css/style.css" rel="stylesheet"/>
+</head>
+<body>
+<header>
+<strong>
+    SENA · Gestión de ambientes
+   </strong>
+<span>
+    Regional Putumayo · ES
+   </span>
+</header>
+<aside>
+<nav aria-label="Menú principal">
+<!-- Inicio de sección general -->
+<details>
+<summary>Principal</summary>
+<ul>
+<li>
+<a href="../index.html">
+        Inicio
+       </a>
+</li>
+<li>
+<a href="login.html">
+        Inicio de sesión
+       </a>
+</li>
+<li>
+<a href="asignacion.html">
+        Asignación de horarios
+       </a>
+</li>
+<li>
+<a href="detalle-curso.html">
+        Detalle del curso
+       </a>
+</li>
+</ul>
+</details>
+<!-- Fin de sección general -->
+<!-- Esther empieza aquí -->
+<details>
+<summary>Ambientes e instructores</summary>
+<ul>
+<li>
+<a href="ambientes.html">
+        Administración de ambientes
+       </a>
+</li>
+<li>
+<a href="registrar-ambiente.html">
+        Registrar ambiente
+       </a>
+</li>
+<li>
+<a href="instructores.html">
+        Registro de instructores
+       </a>
+</li>
+</ul>
+</details>
+<!-- Esther termina aquí -->
+<!-- Ruben empieza aquí -->
+<details>
+<summary>Reportes y permisos</summary>
+<ul>
+<li>
+<a href="reportes.html">
+        Reportes y consultas
+       </a>
+</li>
+<li>
+<a href="permisos.html">
+        Gestión de permisos
+       </a>
+</li>
+<li>
+<a href="mi-horario.html">
+        Horario del instructor
+       </a>
+</li>
+</ul>
+</details>
+<!-- Ruben termina aquí -->
+<!-- Karol empieza aquí -->
+<details open="">
+<summary>Disponibilidad y calendario</summary>
+<ul>
+<li>
+<a aria-current="page" href="disponibilidad.html">
+        Consulta en tiempo real
+       </a>
+</li>
+<li>
+<a href="calendario.html">
+        Calendario visual
+       </a>
+</li>
+<li>
+<a href="detalle-ambiente.html">
+        Detalle de ambiente
+       </a>
+</li>
+</ul>
+</details>
+<!-- Karol termina aquí -->
+<!-- Camilo empieza aquí -->
+<details>
+<summary>Notificaciones y ubicaciones</summary>
+<ul>
+<li>
+<a href="notificaciones.html">
+        Notificaciones de cambios
+       </a>
+</li>
+<li>
+<a href="sedes.html">
+        Gestión por sedes y municipios
+       </a>
+</li>
+<li>
+<a href="mapa.html">
+        Mapa de municipios
+       </a>
+</li>
+</ul>
+</details>
+<!-- Camilo termina aquí -->
+<!-- Alex empieza aquí -->
+<details>
+<summary>Búsqueda y registros</summary>
+<ul>
+<li>
+<a href="busqueda-avanzada.html">
+        Búsqueda avanzada
+       </a>
+</li>
+<li>
+<a href="historial-cambios.html">
+        Historial de cambios
+       </a>
+</li>
+<li>
+<a href="exportacion.html">
+        Exportación de información
+       </a>
+</li>
+</ul>
+</details>
+<!-- Alex termina aquí -->
+</nav>
+</aside>
+<main>
+<!-- Karol empieza aquí -->
+<h1>
+    Consulta en tiempo real
+   </h1>
+<p class="nota">
+    Datos de demostración académica.
+   </p>
+<section>
+<h2>
+     Consultar disponibilidad
+    </h2>
+<form>
+<fieldset>
+<legend>
+       Consultar disponibilidad
+      </legend>
+<div class="filtros">
+<div class="campo">
+<label for="municipio">
+         Municipio
+        </label>
+<select id="municipio" name="municipio">
+<option value="">
+          Seleccione
+         </option>
+<option>
+          Colón
+         </option>
+<option>
+          Mocoa
+         </option>
+<option>
+          Orito
+         </option>
+<option>
+          Puerto Asís
+         </option>
+<option>
+          Puerto Caicedo
+         </option>
+<option>
+          Puerto Guzmán
+         </option>
+<option>
+          Puerto Leguízamo
+         </option>
+<option>
+          San Francisco
+         </option>
+<option>
+          San Miguel
+         </option>
+<option>
+          Santiago
+         </option>
+<option>
+          Sibundoy
+         </option>
+<option>
+          Valle del Guamuez
+         </option>
+<option>
+          Villagarzón
+         </option>
+</select>
+</div>
+<div class="campo">
+<label for="sede">
+         Sede
+        </label>
+<select id="sede" name="sede">
+<option value="">
+          Seleccione
+         </option>
+<option>
+          Centro Arapaima
+         </option>
+</select>
+</div>
+<div class="campo">
+<label for="aula">
+         Aula
+        </label>
+<select id="aula" name="aula">
+<option value="">
+          Seleccione
+         </option>
+<option>
+          Laboratorio 201
+         </option>
+<option>
+          Aula 102
+         </option>
+<option>
+          Lab 102
+         </option>
+</select>
+</div>
+</div>
+<div class="acciones">
+<button type="reset">
+        Limpiar
+       </button>
+<button class="btn-primario" type="submit">
+        Consultar
+       </button>
+</div>
+</fieldset>
+</form>
+<p class="nota">
+     Formulario de demostración, sin persistencia.
+    </p>
+</section>
+<section>
+<h2>
+     Estado de ambientes
+    </h2>
+<div class="tabla-scroll">
+<table class="tabla-datos">
+<caption>
+       Estado de ambientes
+      </caption>
+<thead>
+<tr>
+<th scope="col">
+         Ambiente
+        </th>
+<th scope="col">
+         Estado
+        </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Ambiente">
+         Laboratorio 201
+        </td>
+<td data-label="Estado">
+<span class="libre">
+          Libre
+         </span>
+</td>
+</tr>
+<tr>
+<td data-label="Ambiente">
+         Aula 102
+        </td>
+<td data-label="Estado">
+<span class="mantenimiento">
+          Mantenimiento
+         </span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<a href="detalle-ambiente.html">
+    Ver detalle
+   </a>
+<!-- Karol termina aquí -->
+</main>
+<footer>
+   Centro Agroforestal y Acuícola Arapaima · SENA
+  </footer>
+</body>
+</html>
