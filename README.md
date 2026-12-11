@@ -28,4 +28,6 @@ repositorio clase: https://github.com/Mauricio555555/ControlDeAmbientes.git
 # Colaboradores
 Juan Camilo
 alex dubernay 
-ruben salinas
+ruben salinas 
+karol Montenegro
+

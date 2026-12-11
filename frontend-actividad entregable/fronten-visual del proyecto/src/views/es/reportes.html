@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>
+   Reportes y consultas | SENA
+  </title>
+<link href="../../css/style.css" rel="stylesheet"/>
+</head>
+<body>
+<header>
+<strong>
+    SENA · Gestión de ambientes
+   </strong>
+<span>
+    Regional Putumayo · ES
+   </span>
+</header>
+<aside>
+<nav aria-label="Menú principal">
+<!-- Inicio de sección general -->
+<details>
+<summary>Principal</summary>
+<ul>
+<li>
+<a href="../../../index.html">
+        Inicio
+       </a>
+</li>
+<li>
+<a href="login.html">
+        Inicio de sesión
+       </a>
+</li>
+<li>
+<a href="asignacion.html">
+        Asignación de horarios
+       </a>
+</li>
+<li>
+<a href="detalle-curso.html">
+        Detalle del curso
+       </a>
+</li>
+</ul>
+</details>
+<!-- Fin de sección general -->
+<!-- Esther empieza aquí -->
+<details>
+<summary>Ambientes e instructores</summary>
+<ul>
+<li>
+<a href="ambientes.html">
+        Administración de ambientes
+       </a>
+</li>
+<li>
+<a href="registrar-ambiente.html">
+        Registrar ambiente
+       </a>
+</li>
+<li>
+<a href="instructores.html">
+        Registro de instructores
+       </a>
+</li>
+</ul>
+</details>
+<!-- Esther termina aquí -->
+<!-- Ruben empieza aquí -->
+<details open="">
+<summary>Reportes y permisos</summary>
+<ul>
+<li>
+<a aria-current="page" href="reportes.html">
+        Reportes y consultas
+       </a>
+</li>
+<li>
+<a href="permisos.html">
+        Gestión de permisos
+       </a>
+</li>
+<li>
+<a href="mi-horario.html">
+        Horario del instructor
+       </a>
+</li>
+</ul>
+</details>
+<!-- Ruben termina aquí -->
+<!-- Karol empieza aquí -->
+<details>
+<summary>Disponibilidad y calendario</summary>
+<ul>
+<li>
+<a href="disponibilidad.html">
+        Consulta en tiempo real
+       </a>
+</li>
+<li>
+<a href="calendario.html">
+        Calendario visual
+       </a>
+</li>
+<li>
+<a href="detalle-ambiente.html">
+        Detalle de ambiente
+       </a>
+</li>
+</ul>
+</details>
+<!-- Karol termina aquí -->
+<!-- Camilo empieza aquí -->
+<details>
+<summary>Notificaciones y ubicaciones</summary>
+<ul>
+<li>
+<a href="notificaciones.html">
+        Notificaciones de cambios
+       </a>
+</li>
+<li>
+<a href="sedes.html">
+        Gestión por sedes y municipios
+       </a>
+</li>
+<li>
+<a href="mapa.html">
+        Mapa de municipios
+       </a>
+</li>
+</ul>
+</details>
+<!-- Camilo termina aquí -->
+<!-- Alex empieza aquí -->
+<details>
+<summary>Búsqueda y registros</summary>
+<ul>
+<li>
+<a href="busqueda-avanzada.html">
+        Búsqueda avanzada
+       </a>
+</li>
+<li>
+<a href="historial-cambios.html">
+        Historial de cambios
+       </a>
+</li>
+<li>
+<a href="exportacion.html">
+        Exportación de información
+       </a>
+</li>
+</ul>
+</details>
+<!-- Alex termina aquí -->
+</nav>
+</aside>
+<main>
+<!-- Ruben empieza aquí -->
+<h1>
+    Reportes y consultas
+   </h1>
+<p class="nota">
+    Datos de demostración académica.
+   </p>
+<section>
+<h2>
+     Filtros del reporte
+    </h2>
+<form>
+<fieldset>
+<legend>
+       Filtros del reporte
+      </legend>
+<div class="filtros">
+<div class="campo">
+<label for="municipio">
+         Municipio
+        </label>
+<select id="municipio" name="municipio">
+<option value="">
+          Seleccione
+         </option>
+<option>
+          Colón
+         </option>
+<option>
+          Mocoa
+         </option>
+<option>
+          Orito
+         </option>
+<option>
+          Puerto Asís
+         </option>
+<option>
+          Puerto Caicedo
+         </option>
+<option>
+          Puerto Guzmán
+         </option>
+<option>
+          Puerto Leguízamo
+         </option>
+<option>
+          San Francisco
+         </option>
+<option>
+          San Miguel
+         </option>
+<option>
+          Santiago
+         </option>
+<option>
+          Sibundoy
+         </option>
+<option>
+          Valle del Guamuez
+         </option>
+<option>
+          Villagarzón
+         </option>
+</select>
+</div>
+<div class="campo">
+<label for="sede">
+         Sede
+        </label>
+<select id="sede" name="sede">
+<option value="">
+          Seleccione
+         </option>
+<option>
+          Centro Arapaima
+         </option>
+</select>
+</div>
+<div class="campo">
+<label for="instructor">
+         Instructor
+        </label>
+<select id="instructor" name="instructor">
+<option value="">
+          Seleccione
+         </option>
+<option>
+          Juan Pérez
+         </option>
+<option>
+          María Gómez
+         </option>
+</select>
+</div>
+<div class="campo">
+<label for="fecha-inicial">
+         Fecha inicial
+        </label>
+<input id="fecha-inicial" name="fecha-inicial" type="date"/>
+</div>
+<div class="campo">
+<label for="fecha-final">
+         Fecha final
+        </label>
+<input id="fecha-final" name="fecha-final" type="date"/>
+</div>
+</div>
+<div class="acciones">
+<button type="reset">
+        Limpiar
+       </button>
+<button class="btn-primario" type="submit">
+        Consultar
+       </button>
+</div>
+</fieldset>
+</form>
+<p class="nota">
+     Formulario de demostración, sin persistencia.
+    </p>
+</section>
+<section>
+<h2>
+     Consulta de cursos
+    </h2>
+<div class="tabla-scroll">
+<table class="tabla-datos">
+<caption>
+       Consulta de cursos
+      </caption>
+<thead>
+<tr>
+<th scope="col">
+         Ficha
+        </th>
+<th scope="col">
+         Programa
+        </th>
+<th scope="col">
+         Municipio
+        </th>
+<th scope="col">
+         Sede
+        </th>
+<th scope="col">
+         Aula
+        </th>
+<th scope="col">
+         Instructor
+        </th>
+<th scope="col">
+         Horario
+        </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Ficha">
+         1000001
+        </td>
+<td data-label="Programa">
+         Análisis y Desarrollo de Software
+        </td>
+<td data-label="Municipio">
+         Puerto Asís
+        </td>
+<td data-label="Sede">
+         Centro Arapaima
+        </td>
+<td data-label="Aula">
+         Laboratorio 201
+        </td>
+<td data-label="Instructor">
+         Juan Pérez
+        </td>
+<td data-label="Horario">
+         Lunes 08:00–10:00
+        </td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- Ruben termina aquí -->
+</main>
+<footer>
+   Centro Agroforestal y Acuícola Arapaima · SENA
+  </footer>
+</body>
+</html>

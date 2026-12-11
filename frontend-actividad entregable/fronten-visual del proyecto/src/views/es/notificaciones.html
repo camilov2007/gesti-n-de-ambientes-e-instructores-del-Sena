@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>
+   Notificaciones de cambios | SENA
+  </title>
+<link href="../../css/style.css" rel="stylesheet"/>
+</head>
+<body>
+<header>
+<strong>
+    SENA · Gestión de ambientes
+   </strong>
+<span>
+    Regional Putumayo · ES
+   </span>
+</header>
+<aside>
+<nav aria-label="Menú principal">
+<!-- Inicio de sección general -->
+<details>
+<summary>Principal</summary>
+<ul>
+<li>
+<a href="../../../index.html">
+        Inicio
+       </a>
+</li>
+<li>
+<a href="login.html">
+        Inicio de sesión
+       </a>
+</li>
+<li>
+<a href="asignacion.html">
+        Asignación de horarios
+       </a>
+</li>
+<li>
+<a href="detalle-curso.html">
+        Detalle del curso
+       </a>
+</li>
+</ul>
+</details>
+<!-- Fin de sección general -->
+<!-- Esther empieza aquí -->
+<details>
+<summary>Ambientes e instructores</summary>
+<ul>
+<li>
+<a href="ambientes.html">
+        Administración de ambientes
+       </a>
+</li>
+<li>
+<a href="registrar-ambiente.html">
+        Registrar ambiente
+       </a>
+</li>
+<li>
+<a href="instructores.html">
+        Registro de instructores
+       </a>
+</li>
+</ul>
+</details>
+<!-- Esther termina aquí -->
+<!-- Ruben empieza aquí -->
+<details>
+<summary>Reportes y permisos</summary>
+<ul>
+<li>
+<a href="reportes.html">
+        Reportes y consultas
+       </a>
+</li>
+<li>
+<a href="permisos.html">
+        Gestión de permisos
+       </a>
+</li>
+<li>
+<a href="mi-horario.html">
+        Horario del instructor
+       </a>
+</li>
+</ul>
+</details>
+<!-- Ruben termina aquí -->
+<!-- Karol empieza aquí -->
+<details>
+<summary>Disponibilidad y calendario</summary>
+<ul>
+<li>
+<a href="disponibilidad.html">
+        Consulta en tiempo real
+       </a>
+</li>
+<li>
+<a href="calendario.html">
+        Calendario visual
+       </a>
+</li>
+<li>
+<a href="detalle-ambiente.html">
+        Detalle de ambiente
+       </a>
+</li>
+</ul>
+</details>
+<!-- Karol termina aquí -->
+<!-- Camilo empieza aquí -->
+<details open="">
+<summary>Notificaciones y ubicaciones</summary>
+<ul>
+<li>
+<a aria-current="page" href="notificaciones.html">
+        Notificaciones de cambios
+       </a>
+</li>
+<li>
+<a href="sedes.html">
+        Gestión por sedes y municipios
+       </a>
+</li>
+<li>
+<a href="mapa.html">
+        Mapa de municipios
+       </a>
+</li>
+</ul>
+</details>
+<!-- Camilo termina aquí -->
+<!-- Alex empieza aquí -->
+<details>
+<summary>Búsqueda y registros</summary>
+<ul>
+<li>
+<a href="busqueda-avanzada.html">
+        Búsqueda avanzada
+       </a>
+</li>
+<li>
+<a href="historial-cambios.html">
+        Historial de cambios
+       </a>
+</li>
+<li>
+<a href="exportacion.html">
+        Exportación de información
+       </a>
+</li>
+</ul>
+</details>
+<!-- Alex termina aquí -->
+</nav>
+</aside>
+<main>
+<!-- Camilo empieza aquí -->
+<h1>
+    Notificaciones de cambios
+   </h1>
+<p class="nota">
+    Datos de demostración académica.
+   </p>
+<section>
+<h2>
+     Filtrar notificaciones
+    </h2>
+<form>
+<fieldset>
+<legend>
+       Filtrar notificaciones
+      </legend>
+<div class="filtros">
+<div class="campo">
+<label for="tipo">
+         Tipo
+        </label>
+<select id="tipo" name="tipo">
+<option value="">
+          Seleccione
+         </option>
+<option>
+          Cambio de horario
+         </option>
+<option>
+          Cambio de ambiente
+         </option>
+</select>
+</div>
+<div class="campo">
+<label for="fecha">
+         Fecha
+        </label>
+<input id="fecha" name="fecha" type="date"/>
+</div>
+</div>
+<div class="acciones">
+<button type="reset">
+        Limpiar
+       </button>
+<button class="btn-primario" type="submit">
+        Consultar
+       </button>
+</div>
+</fieldset>
+</form>
+<p class="nota">
+     Formulario de demostración, sin persistencia.
+    </p>
+</section>
+<section>
+<h2>
+     Notificaciones
+    </h2>
+<div class="tabla-scroll">
+<table class="tabla-datos">
+<caption>
+       Notificaciones
+      </caption>
+<thead>
+<tr>
+<th scope="col">
+         Fecha
+        </th>
+<th scope="col">
+         Mensaje
+        </th>
+<th scope="col">
+         Estado
+        </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Fecha">
+         2026-12-01
+        </td>
+<td data-label="Mensaje">
+         Cambio de aula de la ficha 1000001
+        </td>
+<td data-label="Estado">
+         Pendiente
+        </td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- Camilo termina aquí -->
+</main>
+<footer>
+   Centro Agroforestal y Acuícola Arapaima · SENA
+  </footer>
+</body>
+</html>
