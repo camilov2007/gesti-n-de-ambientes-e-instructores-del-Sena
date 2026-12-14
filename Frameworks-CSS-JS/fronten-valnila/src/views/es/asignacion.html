@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Asignacion | Gestión de ambientes Putumayo</title>
+
+
+
+
+<link href="https://fonts.googleapis.com" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter&amp;display=swap" rel="stylesheet"/>
+<link href="../../css/style.css" rel="stylesheet"/></head>
+<body class="grid min-h-screen grid-rows-[auto_1fr_auto] font-base bg-fondo text-texto">
+<a class="sr-only focus:not-sr-only focus-visible:outline-2 focus-visible:outline-secundario" href="#contenido">Saltar al contenido</a>
+<header class="bg-primario text-white flex flex-wrap items-center justify-between gap-3 p-4 bg-primario text-white p-4">
+<p class="font-bold text-lg"><a class="focus-visible:outline-2 focus-visible:outline-secundario" href="../../../index.html"> Gestión de <span> ambientes e instructores</span></a></p>
+<nav aria-label="Menú principal">
+<ul class="flex flex-wrap gap-2">
+<li><a aria-current="page" class="inline-flex rounded-md px-3 py-2 hover:bg-primario-oscuro focus-visible:outline-2 focus-visible:outline-secundario focus-visible:outline-2 focus-visible:outline-secundario" href="../../../index.html">Inicio</a></li>
+<li><a class="inline-flex rounded-md px-3 py-2 hover:bg-primario-oscuro focus-visible:outline-2 focus-visible:outline-secundario focus-visible:outline-2 focus-visible:outline-secundario" href="consulta-cursos.html">Cursos</a></li>
+<li><a class="inline-flex rounded-md px-3 py-2 hover:bg-primario-oscuro focus-visible:outline-2 focus-visible:outline-secundario focus-visible:outline-2 focus-visible:outline-secundario" href="municipios.html">Municipios</a></li>
+<li><a class="inline-flex rounded-md px-3 py-2 hover:bg-primario-oscuro focus-visible:outline-2 focus-visible:outline-secundario focus-visible:outline-2 focus-visible:outline-secundario" href="disponibilidad.html">Disponibilidad</a></li>
+<li><a class="inline-flex rounded-md px-3 py-2 hover:bg-primario-oscuro focus-visible:outline-2 focus-visible:outline-secundario focus-visible:outline-2 focus-visible:outline-secundario" href="asignacion.html">Asignacion</a></li>
+</ul>
+</nav>
+</header>
+<main class="mx-auto w-full min-w-0 max-w-7xl px-4 py-6 md:px-8 mx-auto w-full min-w-0 max-w-7xl p-4" id="contenido">
+<h1 class="mb-4 text-2xl font-bold md:text-3xl">Asignacion de ambientes, instructores y horarios</h1>
+<form action="#" class="grid gap-4" id="form_asignacion" method="post">
+<fieldset class="grid min-w-0 gap-3 rounded-lg border border-borde p-4 md:grid-cols-2 lg:grid-cols-4">
+<legend class="font-semibold px-2">Curso y Ubicación</legend>
+<p class="campo">
+<label class="font-semibold text-sm" for="ficha">Ficha</label>
+<select aria-describedby="error-ficha" class="control" id="ficha" name="ficha" required="">
+<option value="">--</option>
+<option value="100001">100001 Análisis y Desarrollo de Software</option>
+<option value="100002">100002 Gestión Empresarial</option>
+<option value="100003">100003 Acuicultura</option>
+</select>
+<span class="text-sm text-error min-h-5" id="error-ficha"></span>
+</p>
+<p class="campo">
+<label class="font-semibold text-sm" for="municipio">Municipio</label>
+<select aria-describedby="error-municipio" class="control" id="municipio" name="municipio" required="">
+<option value="">--</option>
+<option value="puerto-asís">Puerto Asís</option>
+<option value="mocoa">Mocoa</option>
+<option value="orito">Orito</option>
+<option value="puerto-caicedo">Puerto Caicedo</option>
+</select>
+<span class="text-sm text-error min-h-5" id="error-municipio"></span>
+</p>
+<p class="campo">
+<label class="font-semibold text-sm" for="sede">Sede</label>
+<select aria-describedby="error-sede" class="control" id="sede" name="sede" required="">
+<option value="">--</option>
+<option value="1">CAAA - 1</option>
+<option value="2">CAAA - 2</option>
+<option value="3">CAAA - 3</option>
+</select>
+<span class="text-sm text-error min-h-5" id="error-sede"></span>
+</p>
+<p class="campo">
+<label class="font-semibold text-sm" for="aula">Aula</label>
+<select aria-describedby="error-ambiente" class="control" id="aula" name="aula" required="">
+<option value="">--</option>
+<option value="101">101</option>
+<option value="102">102</option>
+<option value="103">103</option>
+</select>
+<span class="text-sm text-error min-h-5" id="error-ambiente"></span>
+</p>
+</fieldset>
+<fieldset class="grid min-w-0 gap-3 rounded-lg border border-borde p-4 md:grid-cols-2 lg:grid-cols-4">
+<legend class="font-semibold px-2">Instructor y horaio</legend>
+<p class="campo">
+<label class="font-semibold text-sm" for="instructor">Instructor</label>
+<select aria-describedby="error-instructor" class="control" id="instructor" name="instructor" required="">
+<option value="">--</option>
+<option value="instructor-1">Instructor 1</option>
+<option value="instructor-2">Instructor 2</option>
+<option value="instructor-3">Instructor 3</option>
+<option value="instructor-4">Instructor 4</option>
+</select>
+<span class="text-sm text-error min-h-5" id="error-instructor"></span>
+</p>
+<p class="campo">
+<label class="font-semibold text-sm" for="dia">Día</label>
+<select aria-describedby="error-dia" class="control" id="dia" name="dia" required="">
+<option value="">--</option>
+<option value="1">Lunes</option>
+<option value="2">Martes</option>
+<option value="3">Miércoles</option>
+<option value="4">Jueves</option>
+<option value="5">Viernes</option>
+</select>
+<span class="text-sm text-error min-h-5" id="error-dia"></span>
+</p>
+<p class="campo">
+<label class="font-semibold text-sm" for="inicio">Hora Inicio</label>
+<input aria-describedby="error-inicio" class="control" id="inicio" max="23:59" min="06:00" name="inicio" required="" step="1800" type="time"/>
+<span class="text-sm text-error min-h-5" id="error-inicio"></span>
+</p>
+<p class="campo">
+<label class="font-semibold text-sm" for="fin">Hora Fin</label>
+<input aria-describedby="error-fin" class="control" id="fin" max="23:59" min="06:00" name="fin" required="" step="1800" type="time"/>
+<span class="text-sm text-error min-h-5" id="error-fin"></span>
+</p>
+</fieldset>
+<p class="flex flex-wrap justify-end gap-3">
+<button class="btn-secundario" type="reset">Limpiar</button>
+<button class="btn-primario" type="submit">Guardar asignación</button>
+</p>
+</form>
+</main>
+<footer class="bg-primario-oscuro p-4 text-center text-sm text-white bg-primario-oscuro text-white p-4 text-center">
+<p>Centro Agroforestal y Acuícola Arapaima - SENA Regional Putumayo</p>
+</footer>
+</body>
+</html>

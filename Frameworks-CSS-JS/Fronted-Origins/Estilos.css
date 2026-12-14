@@ -1,0 +1,198 @@
+:root {
+  /* Colores principales */
+  --color-primario: #0f766e;
+  --color-primario-oscuro: #115e59;
+  --color-primario-claro: #ccfbf1;
+  --color-secundario: #f59e0b;
+  --color-base: #000000;
+  --color-texto-blanco: #ffffff;
+  --color-borde: #cbd5e1;
+
+  /* Tipografía y espaciado */
+  --fuente-principal: "Inter", sans-serif;
+  --texto-base: 1rem;
+  --interlineado: 1.5;
+}
+
+/* Base */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--fuente-principal);
+  font-size: var(--texto-base);
+  line-height: var(--interlineado);
+  color: var(--color-base);
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+  color: var(--color-primario-oscuro);
+  margin: 0 0 1.25rem;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1rem;
+}
+
+p {
+  margin: 0 0 1.25rem;
+}
+
+a {
+  color: var(--color-primario);
+}
+
+a:hover {
+  color: var(--color-primario-oscuro);
+}
+
+/* Header */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 1rem;
+  background-color: var(--color-primario);
+  color: var(--color-texto-blanco);
+}
+
+header nav ul {
+  list-style: none;      
+  margin: 0;
+  padding: 0;
+  display: flex;          
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+header nav a {
+  color: #ffffff;      
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+}
+
+header nav a:hover,
+header nav a:focus {
+  background-color: var(--color-primario-oscuro, #115e59);
+  color: var(--color-primario-claro, #ccfbf1);
+  text-decoration: underline;
+}
+
+header p {
+  margin: 0;
+  font-size: x-large;
+}
+
+/* Sección y tabla de roles */
+.roles-section {
+  margin: 2rem auto;
+  padding: 0 1rem;
+  max-width: 900px;
+}
+
+.tabla-roles {
+  width: 100%;
+  margin: 1rem 0;
+  border-collapse: collapse;
+  background-color: var(--color-texto-blanco);
+}
+
+.tabla-roles caption {
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+  text-align: left;
+  color: var(--color-primario-oscuro);
+}
+
+.tabla-roles th,
+.tabla-roles td {
+  border: 1px solid var(--color-borde);
+  padding: 0.75rem 1rem;
+  text-align: left;
+}
+
+.tabla-roles thead th {
+  background-color: var(--color-primario-claro);
+  color: var(--color-primario-oscuro);
+}
+
+.tabla-roles tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+/*tabla de contenidos*/
+
+.contenido {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.tabla-contenedor {
+  margin: 1.5rem 0;
+  overflow-x: auto; 
+}
+
+.tabla {
+  width: 100%;
+  min-width: 520px; 
+  border-collapse: collapse;
+  background-color: var(--color-texto-blanco, #ffffff);
+}
+
+.tabla caption {
+  margin-bottom: 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-align: left;
+  color: var(--color-primario-oscuro, #115e59);
+}
+
+.tabla th,
+.tabla td {
+  border: 1px solid var(--color-borde, #cbd5e1);
+  padding: 0.75rem 1rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.tabla thead th {
+  background-color: var(--color-primario-claro, #ccfbf1);
+  color: var(--color-primario-oscuro, #115e59);
+}
+
+.tabla tbody th {
+  width: 30%; 
+  font-weight: 600;
+  color: var(--color-primario-oscuro, #115e59);
+}
+
+.tabla tbody td {
+  width: 70%;
+}
+
+.tabla tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}

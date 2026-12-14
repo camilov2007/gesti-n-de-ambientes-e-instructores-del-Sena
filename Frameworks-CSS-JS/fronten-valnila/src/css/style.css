@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primario: #0f766e;
+    --color-primario-oscuro: #115e59;
+    --color-primario-claro: #ccfbf1;
+    --color-secundario: #f59e0b;
+    --color-superficie: #ffffff;
+    --color-texto: #1f2937;
+    --color-texto-suave: #4b5563;
+    --color-texto-claro: #ffffff;
+    --color-fondo: #f8fafc;
+    --color-borde: #cbd5e1;
+    --color-error: #b91c1c;
+    --color-exit: #15803d;
+
+    --color-libre: #dcfce7;
+    --color-libre-texto: #166534;
+    --color-ocupado: #fee2e2;
+    --color-ocupado-texto: #991b1b;
+    --color-manteniento: #fef3c7;
+    --color-manteniento-texto: #92400e;
+
+    --font-base: "Inter", system-ui, -apple-system, "Segue UI", Roboto, sans-serif;
+
+    --area-min: 35px;
+}
+
+@layer components{
+    .cards{
+        @apply block h-full rounded-lg border border-primario border-l-4 border-l-primario bg-white p-4 shadow-sm shadow-black hover:border-l-secundario;
+    }
+}
+
+@layer components {
+ .campo { @apply flex min-w-0 flex-col gap-1; }
+ .control { @apply w-full min-w-0 rounded-lg border border-borde bg-superficie p-2 text-texto hover:border-primario focus-visible:outline-2 focus-visible:outline-secundario disabled:opacity-50 disabled:cursor-not-allowed user-invalid:border-error; }
+ .btn-primario { @apply rounded-lg bg-primario px-4 py-2 font-semibold text-white hover:bg-primario-oscuro focus-visible:outline-2 focus-visible:outline-secundario disabled:opacity-50 disabled:cursor-not-allowed; }
+ .btn-secundario { @apply rounded-lg border border-primario px-4 py-2 text-primario hover:bg-primario-claro focus-visible:outline-2 focus-visible:outline-secundario disabled:opacity-50; }
+ .celda-horario { @apply min-h-12 p-2 hover:bg-primario-claro; }
+}

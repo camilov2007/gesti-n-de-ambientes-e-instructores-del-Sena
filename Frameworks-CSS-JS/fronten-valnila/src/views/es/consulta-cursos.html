@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Consulta de cursos | Gestión de ambientes Putumayo</title>
+
+
+
+
+<link href="https://fonts.googleapis.com" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter&amp;display=swap" rel="stylesheet"/>
+<link href="../../css/style.css" rel="stylesheet"/></head>
+<body class="grid min-h-screen grid-rows-[auto_1fr_auto] font-base bg-fondo text-texto">
+<a class="sr-only focus:not-sr-only focus-visible:outline-2 focus-visible:outline-secundario" href="#contenido">Saltar al contenido</a>
+<header class="bg-primario text-white flex flex-wrap items-center justify-between gap-3 p-4 bg-primario text-white p-4">
+<p class="font-bold text-lg"><a class="focus-visible:outline-2 focus-visible:outline-secundario" href="../../../index.html"> Gestión de <span> ambientes e instructores</span></a></p>
+<nav aria-label="Menú principal">
+<ul class="flex flex-wrap gap-2">
+<li><a aria-current="page" class="inline-flex rounded-md px-3 py-2 hover:bg-primario-oscuro focus-visible:outline-2 focus-visible:outline-secundario focus-visible:outline-2 focus-visible:outline-secundario" href="../../../index.html">Inicio</a></li>
+<li><a class="inline-flex rounded-md px-3 py-2 hover:bg-primario-oscuro focus-visible:outline-2 focus-visible:outline-secundario focus-visible:outline-2 focus-visible:outline-secundario" href="consulta-cursos.html">Cursos</a></li>
+<li><a class="inline-flex rounded-md px-3 py-2 hover:bg-primario-oscuro focus-visible:outline-2 focus-visible:outline-secundario focus-visible:outline-2 focus-visible:outline-secundario" href="municipios.html">Municipios</a></li>
+<li><a class="inline-flex rounded-md px-3 py-2 hover:bg-primario-oscuro focus-visible:outline-2 focus-visible:outline-secundario focus-visible:outline-2 focus-visible:outline-secundario" href="disponibilidad.html">Disponibilidad</a></li>
+<li><a class="inline-flex rounded-md px-3 py-2 hover:bg-primario-oscuro focus-visible:outline-2 focus-visible:outline-secundario focus-visible:outline-2 focus-visible:outline-secundario" href="asignacion.html">Asignacion</a></li>
+</ul>
+</nav>
+</header>
+<main class="mx-auto w-full min-w-0 max-w-7xl px-4 py-6 md:px-8 mx-auto w-full min-w-0 max-w-7xl p-4" id="contenido">
+<h1 class="mb-4 text-2xl font-bold md:text-3xl">Consulta Cursos</h1>
+<section aria-labelledby="titulo-filtros">
+<h2 class="sr-only my-3 text-lg font-bold" id="titulo-filtros">Detalles del curso</h2>
+<form action="#" class="grid gap-3 rounded-xl border border-borde bg-white p-4 md:grid-cols-2 lg:grid-cols-4" role="search">
+<p class="campo">
+<label class="font-semibold text-sm" for="buscar-ficha">Número de ficha</label>
+<input class="control" id="buscar-ficha" inputmode="numeric" name="ficha" placeholder="Ej. 1000001" type="search"/>
+</p>
+<p class="campo">
+<label class="font-semibold text-sm" for="filtro-municipios">Municipios</label>
+<select class="control" id="filtro-municipios" name="municipio">
+<option value="">Todos</option>
+<option value="puerto-asís">Puerto Asís</option>
+<option value="mocoa">Mocoa</option>
+<option value="orito">Orito</option>
+<option value="puerto-caicedo">Puerto Caicedo</option>
+</select>
+</p>
+<p class="campo">
+<label class="font-semibold text-sm" for="filtro-programa">Programa</label>
+<select class="control" id="filtro-programa" name="programa">
+<option value="">Todos</option>
+<option value="100001">100001 Análisis y Desarrollo de Software</option>
+<option value="100002">100002 Gestión Empresarial</option>
+<option value="100003">100003 Acuicultura</option>
+</select>
+</p>
+<p class="campo">
+<label class="font-semibold text-sm" for="filtro-instructor">Instructor</label>
+<select class="control" id="filtro-instructor" name="instructor">
+<option value="">Todos</option>
+<option>Karol Montenegro</option>
+<option>Nestith Galarcio</option>
+<option>Juan Vasquez</option>
+</select>
+</p>
+</form>
+</section>
+<section aria-labelledby="titulo-resultados">
+<h2 class="my-3 text-lg font-bold" id="titulo-resultados">Resultados</h2>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse bg-white text-sm w-full border-collapse bg-white">
+<caption class="text-left font-semibold py-2">Cursos programados</caption>
+<thead>
+<tr>
+<th class="border-b border-borde p-3 text-left bg-primario text-white p-2 font-semibold" scope="col">Ficha</th>
+<th class="border-b border-borde p-3 text-left bg-primario text-white p-2 font-semibold" scope="col">Programa</th>
+<th class="border-b border-borde p-3 text-left bg-primario text-white p-2 font-semibold" scope="col">Munucipio</th>
+<th class="border-b border-borde p-3 text-left bg-primario text-white p-2 font-semibold" scope="col">Sede</th>
+<th class="border-b border-borde p-3 text-left bg-primario text-white p-2 font-semibold" scope="col">Ambiente</th>
+<th class="border-b border-borde p-3 text-left bg-primario text-white p-2 font-semibold" scope="col">Instructor</th>
+<th class="border-b border-borde p-3 text-left bg-primario text-white p-2 font-semibold" scope="col">Horario</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th class="border-b border-borde p-3 text-left" data-titulo="Ficha" scope="row">100001</th>
+<td class="border-b border-borde p-3 text-left" data-titulo="Programa">Análisis y Desarrollo de Software</td>
+<td class="border-b border-borde p-3 text-left" data-titulo="Munucipio">Puerto Asís</td>
+<td class="border-b border-borde p-3 text-left" data-titulo="Sede">CAAA - 2</td>
+<td class="border-b border-borde p-3 text-left" data-titulo="Ambiente">103</td>
+<td class="border-b border-borde p-3 text-left" data-titulo="Instructor">Karol Montenegro</td>
+<td class="border-b border-borde p-3 text-left" data-titulo="Horario">Lunes 06:00 - 12:00; Miercoles 06:00 - 12:00</td>
+</tr>
+<tr>
+<th class="border-b border-borde p-3 text-left" data-titulo="Ficha" scope="row">100002</th>
+<td class="border-b border-borde p-3 text-left" data-titulo="Programa">Gestión Empresarial</td>
+<td class="border-b border-borde p-3 text-left" data-titulo="Munucipio">Orito</td>
+<td class="border-b border-borde p-3 text-left" data-titulo="Sede">CAAA - 1</td>
+<td class="border-b border-borde p-3 text-left" data-titulo="Ambiente">102</td>
+<td class="border-b border-borde p-3 text-left" data-titulo="Instructor">Juan Vasquez</td>
+<td class="border-b border-borde p-3 text-left" data-titulo="Horario">Lunes 06:00 - 12:00; Miercoles 06:00 - 12:00</td>
+</tr>
+<tr>
+<th class="border-b border-borde p-3 text-left" data-titulo="Ficha" scope="row">100003</th>
+<td class="border-b border-borde p-3 text-left" data-titulo="Programa">Acuicultura</td>
+<td class="border-b border-borde p-3 text-left" data-titulo="Munucipio">Mocoa</td>
+<td class="border-b border-borde p-3 text-left" data-titulo="Sede">CAAA - 3</td>
+<td class="border-b border-borde p-3 text-left" data-titulo="Ambiente">101</td>
+<td class="border-b border-borde p-3 text-left" data-titulo="Instructor">Nestith Galarcio</td>
+<td class="border-b border-borde p-3 text-left" data-titulo="Horario">Lunes 06:00 - 12:00; Miercoles 06:00 - 12:00</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</main>
+<footer class="bg-primario-oscuro p-4 text-center text-sm text-white bg-primario-oscuro text-white p-4 text-center">
+<p>Centro Agroforestal y Acuícola Arapaima - SENA Regional Putumayo</p>
+</footer>
+</body>
+</html>
